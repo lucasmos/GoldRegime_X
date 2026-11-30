@@ -1,0 +1,5 @@
+Strategy,Trades,Win Rate (%),Profit Factor,%Net PnL,%Max DD,Net PnL (USD),Max DD (USD),Censored Tail Signals,Margin Calls,Margin Stop-Outs,Insolvency Stops,Long Trades,Short Trades,Worst Trade Loss (% Acct),Worst Trade Intra-DD (% Acct),"Sharpe (trade-level, nonannualized)",TSL Exits (%),Exit Mix (TP/BE/SL/Time %)
+ATR_REL_VOL_ADX LONDON_PLUS_OVERLAP | BE_ON (No TSL),631,56.74,1.45,162.69,32.01,813.43,194.79,0,0,0,0,308,323,4.24,8.87,3.07,0.0,12/11/29/48
+ATR_REL_VOL_ADX LONDON_PLUS_OVERLAP | BE_ON + TSL 1.25x ATR,638,56.74,1.38,138.03,29.42,690.15,174.89,0,0,0,0,313,325,4.59,10.05,2.85,26.18,7/0/29/38
+ATR_REL_VOL_ADX LONDON_PLUS_OVERLAP | BE_ON + TSL 1.35x ATR,637,56.67,1.39,139.78,26.69,698.88,158.09,0,0,0,0,313,324,4.56,9.68,2.88,24.8,8/0/29/39
+ATR_REL_VOL_ADX LONDON_PLUS_OVERLAP | BE_ON + TSL 1.50x ATR,636,56.76,1.43,156.0,27.7,780.01,164.09,0,0,0,0,312,324,4.16,9.52,3.02,22.64,9/0/29/40
