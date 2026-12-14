@@ -1,0 +1,8 @@
+Policy,Feature,Dev_Quantile,Calibrated_Threshold
+ATR_CAP_ONLY,atr_rel_ratio,REF_3.50,3.5
+GARCH_M5_DESEAS,garch_m5_shock_ratio,P98.5,2.1547
+GARCH_H1_BROADCAST,garch_h1_shock_ratio,P98.0,2.2441
+HAR_RV_GATE,har_rv_shock_ratio,P99.5,2.8607
+HURST_GK_CAP,gk_vol_ratio + hurst,"GK<=P99.0, H<=P92.0","GK<=3.7064, H<=0.6074"
+GARCH_H1_HURST_CAP,garch_h1 + hurst_cap,"H1<=P98.0, H<=P92.0","H1<=2.2441, H<=0.6074"
+HMM_ORTHO_GK,gk_vol_ratio + P(CHOP),GK<=P99.0,"GK<=3.7064, P(CHOP)<0.85"
